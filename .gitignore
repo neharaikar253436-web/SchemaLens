@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+backend/data/
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Vite
+.vite/
