@@ -1,6 +1,6 @@
 # SchemaLens
 
-SchemaLens is an open-source portfolio-grade web application for database metadata discovery and schema exploration. It scans PostgreSQL, MySQL, and SQLite databases and generates interactive metadata views, schema inspection, relationship graphs, and search.
+SchemaLens is a  web application for database metadata discovery and schema exploration. It scans PostgreSQL, MySQL, and SQLite databases and generates interactive metadata views, schema inspection, relationship graphs, and search.
 
 ## Core Features
 
